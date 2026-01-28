@@ -1,0 +1,22 @@
+[
+  {
+    "id": "p1",
+    "title": "Raptor - Front End Repair & Repaint",
+    "model": "Raptor",
+    "year": 2019,
+    "servicesPerformed": ["Frame repair","Repaint","Detail"],
+    "beforeImages": ["/Octocat.png"],
+    "afterImages": ["/logo.svg"],
+    "slug": "raptor-front-end-repair"
+  },
+  {
+    "id": "p2",
+    "title": "Defender - Full Facelift",
+    "model": "Defender",
+    "year": 2006,
+    "servicesPerformed": ["Full restoration","Engine tune","Paint"],
+    "beforeImages": ["/Octocat.png"],
+    "afterImages": ["/logo.svg"],
+    "slug": "defender-full-facelift"
+  }
+]

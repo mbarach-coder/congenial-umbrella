@@ -1,0 +1,8 @@
+.site-header{background:#0b2545;color:#fff;padding:12px 0}
+.header-inner{display:flex;align-items:center;justify-content:space-between;max-width:1000px;margin:0 auto;padding:0 16px}
+.logo{color:#fff;font-weight:700;text-decoration:none}
+.main-nav a{color:#dce7ff;margin-left:18px;text-decoration:none}
+.main-nav a.cta{background:#ff6b35;color:#fff;padding:8px 12px;border-radius:6px}
+@media (max-width:640px){
+  .main-nav{display:none}
+}

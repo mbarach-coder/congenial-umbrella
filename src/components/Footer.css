@@ -1,0 +1,8 @@
+.site-footer{background:#f5f7fb;color:#0b2545;padding:28px 0;margin-top:36px}
+.footer-inner{display:flex;gap:24px;max-width:1000px;margin:0 auto;padding:0 16px}
+.col h4{margin:0 0 8px 0}
+.col a{color:#0b2545;text-decoration:none}
+.copyright{max-width:1000px;margin:12px auto 0;padding:0 16px;color:#6b7280;font-size:13px}
+@media (max-width:640px){
+  .footer-inner{flex-direction:column}
+}
